@@ -2,7 +2,7 @@ const DATA_URL = "data.json";
 const LANGUAGE_KEY = "hyeon:selected-language";
 const ADMIN_PASSWORD_KEY = "hyeon:admin-password";
 const THEME_KEY = "hyeon:selected-theme";
-const DEFAULT_ADMIN_PASSWORD = "0302";
+const DEFAULT_ADMIN_PASSWORD = "akxoddl104";
 const THEME_OPTIONS = ["light", "dark", "system"];
 const ADMIN_TABS = [
   { id: "site", label: "Site / Header" },
