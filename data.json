@@ -1,0 +1,1265 @@
+{
+  "site": {
+    "name": "HYEON",
+    "issueLabel": "",
+    "locationLabel": "Republic Of Korea",
+    "defaultLanguage": "ko",
+    "defaultTheme": "system",
+    "logo": "assets/logo/hyeon-logo.png",
+    "heroImage": "assets/images/hero-main.jpg",
+    "profileImage": "assets/images/intro-line-photo.jpg",
+    "businessCardImage": "assets/images/hero-sub.jpg",
+    "languages": [
+      {
+        "code": "ko",
+        "shortLabel": "KR",
+        "label": "Korean"
+      },
+      {
+        "code": "en",
+        "shortLabel": "EN",
+        "label": "English"
+      },
+      {
+        "code": "ja",
+        "shortLabel": "JP",
+        "label": "Japanese"
+      },
+      {
+        "code": "zh",
+        "shortLabel": "中文",
+        "label": "Chinese"
+      }
+    ]
+  },
+  "i18n": {
+    "ko": {
+      "meta": {
+        "title": "HYEON - Guitarist / Session Musician / Artist",
+        "description": "기타리스트 HYEON의 소개, 세션 프로필, 사운드 인덱스, 인스타그램 링크 허브."
+      },
+      "ui": {
+        "menu": "메뉴",
+        "closeMenu": "메뉴 닫기",
+        "admin": "Admin",
+        "language": "언어",
+        "open": "열기",
+        "viewInstagram": "인스타그램 보기",
+        "contact": "연락",
+        "pending": "준비 중",
+        "links": "링크",
+        "tags": "태그"
+      },
+      "hero": {
+        "roleTitle": "기타리스트 / 세션 뮤지션 / 아티스트 / 편곡가",
+        "intro": "녹음과 라이브 환경에서 곡의 구조와 감정선에 맞는 기타 파트, 톤, 레이어를 설계합니다."
+      },
+      "sections": {
+        "about": {
+          "kicker": "PROFILE NOTES",
+          "title": "About HYEON",
+          "description": "곡의 구조와 감정선을 읽고, 기타가 필요한 위치와 질감을 섬세하게 설계합니다."
+        },
+        "strengths": {
+          "kicker": "SESSION NOTES",
+          "title": "Strengths",
+          "description": "곡의 중심을 유지하면서, 기타가 필요한 순간에 명확한 존재감을 남기도록 설계합니다."
+        },
+        "gear": {
+          "kicker": "GEAR INDEX",
+          "title": "Gear",
+          "description": "사용하는 기타, 장비, 레코딩 셋업을 정리하는 공간입니다."
+        },
+        "sound": {
+          "kicker": "SOUND INDEX",
+          "title": "Playing Style / Sound",
+          "description": "장르와 톤 키워드를 가볍게 훑어볼 수 있는 사운드 맵입니다."
+        },
+        "teams": {
+          "kicker": "PROJECT DIRECTORY",
+          "title": "Teams / Projects",
+          "description": "함께하는 팀, 밴드, 프로젝트를 정리합니다."
+        },
+        "instagram": {
+          "kicker": "FIELD ARCHIVE",
+          "title": "Instagram",
+          "description": "진행 중인 작업, 앨범 커버, 활동 기록은 인스타그램을 중심으로 가볍게 업데이트합니다."
+        },
+        "gallery": {
+          "kicker": "PRESS CONTACT SHEET",
+          "title": "Gallery",
+          "description": "프로필, 공연, 장비, 스튜디오, 명함 이미지를 올려두는 섹션입니다."
+        },
+        "contact": {
+          "kicker": "PRESS CONTACT",
+          "title": "Contact",
+          "description": "세션, 라이브, 편곡, 톤 디자인 문의는 인스타그램 또는 이메일로 보내주세요."
+        }
+      },
+      "placeholders": {
+        "logo": "LOGO PENDING",
+        "hero": "HERO IMAGE PENDING",
+        "profile": "PROFILE PHOTO PENDING",
+        "businessCard": "BUSINESS CARD IMAGE PENDING",
+        "gear": "GEAR PHOTO PENDING",
+        "team": "TEAM IMAGE PENDING",
+        "instagram": "INSTAGRAM THUMBNAIL PENDING",
+        "gallery": "PHOTO PENDING",
+        "image": "IMAGE PENDING"
+      }
+    },
+    "en": {
+      "meta": {
+        "title": "HYEON - Guitarist / Session Musician / Artist",
+        "description": "A practical profile, sound index, and Instagram link hub for guitarist HYEON."
+      },
+      "ui": {
+        "menu": "Menu",
+        "closeMenu": "Close menu",
+        "admin": "Admin",
+        "language": "Language",
+        "open": "Open",
+        "viewInstagram": "View Instagram",
+        "contact": "Contact",
+        "pending": "Pending",
+        "links": "Links",
+        "tags": "Tags"
+      },
+      "hero": {
+        "roleTitle": "Guitarist / Session Musician / Artist / Arranger",
+        "intro": "I design guitar parts, tones, and layers that fit the structure and emotional flow of a song in both recording and live settings."
+      },
+      "sections": {
+        "about": {
+          "kicker": "PROFILE NOTES",
+          "title": "About HYEON",
+          "description": "I carefully design the guitar’s place and texture by reading the song’s structure and emotional flow."
+        },
+        "strengths": {
+          "kicker": "SESSION NOTES",
+          "title": "Strengths",
+          "description": "I design guitar parts that support the heart of the song while leaving a clear presence at the moments where the guitar is needed."
+        },
+        "gear": {
+          "kicker": "GEAR INDEX",
+          "title": "Gear",
+          "description": "A space for organizing the guitars, gear, and recording setup I use."
+        },
+        "sound": {
+          "kicker": "SOUND INDEX",
+          "title": "Playing Style / Sound",
+          "description": "A light sound map of genres, tone words, and setup keywords."
+        },
+        "teams": {
+          "kicker": "PROJECT DIRECTORY",
+          "title": "Teams / Projects",
+          "description": "Bands, teams, and projects HYEON belongs to."
+        },
+        "instagram": {
+          "kicker": "FIELD ARCHIVE",
+          "title": "Instagram",
+          "description": "Ongoing works, album covers, and activity notes are kept light through Instagram."
+        },
+        "gallery": {
+          "kicker": "PRESS CONTACT SHEET",
+          "title": "Gallery",
+          "description": "Profile, performance, gear, studio, and business-card images."
+        },
+        "contact": {
+          "kicker": "PRESS CONTACT",
+          "title": "Contact",
+          "description": "For sessions, live support, arrangement, and tone design, use Instagram or email."
+        }
+      },
+      "placeholders": {
+        "logo": "LOGO PENDING",
+        "hero": "HERO IMAGE PENDING",
+        "profile": "PROFILE PHOTO PENDING",
+        "businessCard": "BUSINESS CARD IMAGE PENDING",
+        "gear": "GEAR PHOTO PENDING",
+        "team": "TEAM IMAGE PENDING",
+        "instagram": "INSTAGRAM THUMBNAIL PENDING",
+        "gallery": "PHOTO PENDING",
+        "image": "IMAGE PENDING"
+      }
+    },
+    "ja": {
+      "meta": {
+        "title": "HYEON - Guitarist / Session Musician / Artist",
+        "description": "ギタリストHYEONのプロフィール、サウンドインデックス、Instagramリンクハブ。"
+      },
+      "ui": {
+        "menu": "メニュー",
+        "closeMenu": "メニューを閉じる",
+        "admin": "Admin",
+        "language": "言語",
+        "open": "開く",
+        "viewInstagram": "Instagramを見る",
+        "contact": "連絡先",
+        "pending": "準備中",
+        "links": "リンク",
+        "tags": "タグ"
+      },
+      "hero": {
+        "roleTitle": "ギタリスト / セッションミュージシャン / アーティスト / アレンジャー",
+        "intro": "レコーディングやライブの環境で、楽曲の構成と感情の流れに合ったギターパート、トーン、レイヤーを設計します。"
+      },
+      "sections": {
+        "about": {
+          "kicker": "PROFILE NOTES",
+          "title": "HYEONについて",
+          "description": "楽曲の構成と感情の流れを読み取り、ギターが必要とされる位置と質感を繊細に設計します。"
+        },
+        "strengths": {
+          "kicker": "SESSION NOTES",
+          "title": "強み",
+          "description": "楽曲の軸を保ちながら、ギターが必要な瞬間に確かな存在感を残せるように設計します。"
+        },
+        "gear": {
+          "kicker": "GEAR INDEX",
+          "title": "Gear",
+          "description": "使用しているギター、機材、レコーディング環境を整理するスペースです。"
+        },
+        "sound": {
+          "kicker": "SOUND INDEX",
+          "title": "プレイスタイル / サウンド",
+          "description": "ジャンル、トーンワード、セットアップを軽く見られるサウンドマップです。"
+        },
+        "teams": {
+          "kicker": "PROJECT DIRECTORY",
+          "title": "チーム / プロジェクト",
+          "description": "HYEONが参加するバンド、チーム、プロジェクトです。"
+        },
+        "instagram": {
+          "kicker": "FIELD ARCHIVE",
+          "title": "Instagram",
+          "description": "進行中の作品、アルバムカバー、活動記録はInstagramを中心に更新します。"
+        },
+        "gallery": {
+          "kicker": "PRESS CONTACT SHEET",
+          "title": "写真",
+          "description": "プロフィール、演奏、機材、スタジオ、名刺画像を置くセクションです。"
+        },
+        "contact": {
+          "kicker": "PRESS CONTACT",
+          "title": "Contact",
+          "description": "セッション、ライブ、アレンジ、トーンデザインの相談はInstagramまたはメールでお願いします。"
+        }
+      },
+      "placeholders": {
+        "logo": "LOGO PENDING",
+        "hero": "HERO IMAGE PENDING",
+        "profile": "PROFILE PHOTO PENDING",
+        "businessCard": "BUSINESS CARD IMAGE PENDING",
+        "gear": "GEAR PHOTO PENDING",
+        "team": "TEAM IMAGE PENDING",
+        "instagram": "INSTAGRAM THUMBNAIL PENDING",
+        "gallery": "PHOTO PENDING",
+        "image": "IMAGE PENDING"
+      }
+    },
+    "zh": {
+      "meta": {
+        "title": "HYEON - Guitarist / Session Musician / Artist",
+        "description": "吉他手HYEON的个人介绍、声音索引和Instagram链接主页。"
+      },
+      "ui": {
+        "menu": "菜单",
+        "closeMenu": "关闭菜单",
+        "admin": "Admin",
+        "language": "语言",
+        "open": "打开",
+        "viewInstagram": "查看Instagram",
+        "contact": "联系",
+        "pending": "准备中",
+        "links": "链接",
+        "tags": "标签"
+      },
+      "hero": {
+        "roleTitle": "吉他手 / 录音乐手 / 艺术家 / 编曲人",
+        "intro": "在录音和现场演出环境中，我会根据歌曲的结构与情感脉络，设计合适的吉他声部、音色和层次。"
+      },
+      "sections": {
+        "about": {
+          "kicker": "PROFILE NOTES",
+          "title": "关于HYEON",
+          "description": "我会理解歌曲的结构与情感脉络，并细致地设计吉他所需要的位置与质感。"
+        },
+        "strengths": {
+          "kicker": "SESSION NOTES",
+          "title": "优势",
+          "description": "我会在保持歌曲核心的同时，设计出能在需要吉他的瞬间留下明确存在感的部分。"
+        },
+        "gear": {
+          "kicker": "GEAR INDEX",
+          "title": "Gear",
+          "description": "这是一个整理我所使用的吉他、设备和录音设置的空间。"
+        },
+        "sound": {
+          "kicker": "SOUND INDEX",
+          "title": "演奏风格 / 声音",
+          "description": "轻量展示曲风、音色词和设备关键词的声音地图。"
+        },
+        "teams": {
+          "kicker": "PROJECT DIRECTORY",
+          "title": "团队 / 项目",
+          "description": "HYEON参与的乐队、团队和项目。"
+        },
+        "instagram": {
+          "kicker": "FIELD ARCHIVE",
+          "title": "Instagram",
+          "description": "进行中的作品、专辑封面和活动记录以Instagram为中心更新。"
+        },
+        "gallery": {
+          "kicker": "PRESS CONTACT SHEET",
+          "title": "照片",
+          "description": "个人、演出、器材、录音室和名片图片。"
+        },
+        "contact": {
+          "kicker": "PRESS CONTACT",
+          "title": "Contact",
+          "description": "录音、现场、编配和音色设计咨询请使用Instagram或邮件。"
+        }
+      },
+      "placeholders": {
+        "logo": "LOGO PENDING",
+        "hero": "HERO IMAGE PENDING",
+        "profile": "PROFILE PHOTO PENDING",
+        "businessCard": "BUSINESS CARD IMAGE PENDING",
+        "gear": "GEAR PHOTO PENDING",
+        "team": "TEAM IMAGE PENDING",
+        "instagram": "INSTAGRAM THUMBNAIL PENDING",
+        "gallery": "PHOTO PENDING",
+        "image": "IMAGE PENDING"
+      }
+    }
+  },
+  "menu": [
+    {
+      "id": "about",
+      "href": "#about",
+      "visible": true,
+      "label": {
+        "ko": "소개",
+        "en": "About",
+        "ja": "紹介",
+        "zh": "介绍"
+      }
+    },
+    {
+      "id": "strengths",
+      "href": "#strengths",
+      "visible": true,
+      "label": {
+        "ko": "강점",
+        "en": "Strengths",
+        "ja": "強み",
+        "zh": "优势"
+      }
+    },
+    {
+      "id": "gear",
+      "href": "#gear",
+      "visible": true,
+      "label": {
+        "ko": "장비",
+        "en": "Gear",
+        "ja": "機材",
+        "zh": "器材"
+      }
+    },
+    {
+      "id": "sound",
+      "href": "#sound",
+      "visible": true,
+      "label": {
+        "ko": "사운드",
+        "en": "Sound",
+        "ja": "サウンド",
+        "zh": "声音"
+      }
+    },
+    {
+      "id": "teams",
+      "href": "#teams",
+      "visible": true,
+      "label": {
+        "ko": "팀",
+        "en": "Teams",
+        "ja": "チーム",
+        "zh": "团队"
+      }
+    },
+    {
+      "id": "instagram",
+      "href": "#instagram",
+      "visible": true,
+      "label": {
+        "ko": "Instagram",
+        "en": "Instagram",
+        "ja": "Instagram",
+        "zh": "Instagram"
+      }
+    },
+    {
+      "id": "contact",
+      "href": "#contact",
+      "visible": true,
+      "label": {
+        "ko": "연락",
+        "en": "Contact",
+        "ja": "連絡",
+        "zh": "联系"
+      }
+    }
+  ],
+  "hero": {
+    "buttons": [
+      {
+        "href": "https://www.instagram.com/hhyeon_0302/",
+        "visible": true,
+        "style": "primary",
+        "label": {
+          "ko": "Instagram",
+          "en": "Instagram",
+          "ja": "Instagram",
+          "zh": "Instagram"
+        }
+      },
+      {
+        "href": "#contact",
+        "visible": true,
+        "style": "secondary",
+        "label": {
+          "ko": "Email Inquiry",
+          "en": "Email Inquiry",
+          "ja": "Email Inquiry",
+          "zh": "Email Inquiry"
+        }
+      }
+    ],
+    "notes": [
+      {
+        "visible": true,
+        "label": {
+          "ko": "Session Guitar /  Live Support",
+          "en": "Session Guitar /  Live Support",
+          "ja": "セッションギター / ライブサポート",
+          "zh": "录音吉他 / 录音室吉他 / 现场支援"
+        }
+      },
+      {
+        "visible": true,
+        "label": {
+          "ko": "Guitar Tone Design",
+          "en": "Guitar Tone Design",
+          "ja": "ギターサウンドデザイン",
+          "zh": "吉他声音设计"
+        }
+      },
+      {
+        "visible": true,
+        "label": {
+          "ko": "Arrangment",
+          "en": "Arrangment",
+          "ja": "アレンジ",
+          "zh": "编曲"
+        }
+      }
+    ]
+  },
+  "banners": [
+    {
+      "visible": true,
+      "type": "olive",
+      "url": "#contact",
+      "startDate": "",
+      "endDate": "",
+      "text": {
+        "ko": "Contact",
+        "en": "Contact",
+        "ja": "Contact",
+        "zh": "Contact"
+      },
+      "subtext": {
+        "ko": "Recording / Live Support / Tone Design",
+        "en": "Recording / Live Support / Tone Design",
+        "ja": "Recording / Live Support / Tone Design",
+        "zh": "Recording / Live Support / Tone Design"
+      }
+    },
+    {
+      "visible": true,
+      "type": "brown",
+      "url": "https://www.instagram.com/hhyeon_0302/",
+      "startDate": "",
+      "endDate": "",
+      "text": {
+        "ko": "Instagram",
+        "en": "Instagram",
+        "ja": "Instagram",
+        "zh": "Instagram"
+      },
+      "subtext": {
+        "ko": "",
+        "en": "",
+        "ja": "",
+        "zh": ""
+      }
+    }
+  ],
+  "about": {
+    "paragraphs": {
+      "ko": [
+        "안녕하세요, 기타리스트 HYEON 입니다.",
+        "저는 레코딩 세션 기타와 라이브 서포트, 편곡, 기타 사운드 디자인을 중심으로 작업하고 있습니다. \n곡을 들을 때 가장 먼저 떠올리는 질문은 “여기에서 기타는 어떤 역할을 해야 할까”입니다.",
+        "곡마다 기타가 필요로 하는 깊이와 위치는 다르다고 생각합니다. \n어떤 곡에서는 선명한 리듬이, 어떤 곡에서는 얇게 남는 질감이, 또 어떤 곡에서는 공간을 채우는 레이어가 필요합니다. \n그 역할을 찾아 곡에 가장 잘 맞는 옷을 입히듯 기타 파트와 톤을 설계합니다.",
+        "세션, 라이브, 편곡, 기타 사운드 디자인 문의는 하단의 이메일 또는 인스타그램으로 편하게 남겨주세요."
+      ],
+      "en": [
+        "Hello, I’m HYEON, a guitarist.",
+        "I mainly work on recording session guitar, live support, arrangement, and guitar sound design.\nWhen I listen to a song, the first question I ask is, “What role should the guitar play here?”",
+        "I believe every song requires a different depth and position for the guitar.\nSome songs need a clear rhythm, some need a subtle texture that remains in the background, and others need layers that fill the space.\nI design guitar parts and tones by finding that role, as if dressing the song in the sound that fits it best.",
+        "For session work, live support, arrangement, or guitar sound design inquiries, feel free to contact me through the email or Instagram link below."
+      ],
+      "ja": [
+        "こんにちは、ギタリストのHYEONです。",
+        "私はレコーディングでのセッションギター、ライブサポート、アレンジ、ギターサウンドデザインを中心に活動しています。\n曲を聴くときにまず考えるのは、「この曲の中でギターはどんな役割を果たすべきか」ということです。",
+        "曲ごとに、ギターが必要とする深さや位置は違うと思っています。\nある曲でははっきりとしたリズムが必要で、ある曲では薄く残る質感が必要で、またある曲では空間を満たすレイヤーが必要になります。\nその役割を見つけ、曲にいちばん合う服を着せるように、ギターパートとトーンを設計しています。",
+        "セッション、ライブサポート、アレンジ、ギターサウンドデザインのご相談は、下のメールまたはInstagramからお気軽にご連絡ください。"
+      ],
+      "zh": [
+        "你好，我是吉他手 HYEON。",
+        "我主要从事录音 Session 吉他、现场支援、编曲以及吉他声音设计相关的工作。\n在听一首歌时，我最先想到的问题是：“在这里，吉他应该扮演什么样的角色？”",
+        "我认为每首歌所需要的吉他深度和位置都不一样。\n有些歌需要清晰的节奏，有些歌需要轻轻留下的质感，也有些歌需要填满空间的层次。\n我会找到这个角色，并像为歌曲穿上最合适的衣服一样，设计吉他声部和音色。",
+        "如果有 Session、现场支援、编曲或吉他声音设计相关的咨询，欢迎通过下方的邮箱或 Instagram 联系我。"
+      ]
+    }
+  },
+  "strengths": [
+    {
+      "visible": true,
+      "label": "01",
+      "title": {
+        "ko": "Guitar Sound Design",
+        "en": "Guitar Sound Design",
+        "ja": "ギターサウンドデザイン",
+        "zh": "吉他声音设计"
+      },
+      "description": {
+        "ko": "곡의 분위기와 편곡의 밀도에 맞춰 기타 톤, 레이어, 공간감을 설계합니다.",
+        "en": "I design guitar tones, layers, and spatial textures to match the mood and density of the arrangement.",
+        "ja": "曲の雰囲気とアレンジの密度に合わせて、ギタートーン、レイヤー、空間の質感を設計します。",
+        "zh": "我会根据歌曲的氛围和编曲的密度，设计吉他音色、层次以及空间质感。"
+      }
+    },
+    {
+      "visible": true,
+      "label": "02",
+      "title": {
+        "ko": "Tone Design",
+        "en": "Tone Design",
+        "ja": "トーンデザイン",
+        "zh": "音色设计"
+      },
+      "description": {
+        "ko": "보컬과 트랙의 질감에 맞춰 클린, 크런치, 공간계 톤을 정리합니다.",
+        "en": "Clean, crunch, and spatial tones matched to the vocal and track texture.",
+        "ja": "ボーカルとトラックの質感に合わせてクリーン、クランチ、空間系を整理します。",
+        "zh": "根据人声和歌曲质感整理Clean、Crunch和空间类音色。"
+      }
+    },
+    {
+      "visible": true,
+      "label": "03",
+      "title": {
+        "ko": "Arrangement Support",
+        "en": "Arrangement Support",
+        "ja": "アレンジサポート",
+        "zh": "编配辅助"
+      },
+      "description": {
+        "ko": "기타가 필요한 순간과 비워야 할 순간을 구분해 곡의 흐름을 살립니다.",
+        "en": "Knowing when guitar should speak and when it should leave room.",
+        "ja": "ギターが鳴るべき瞬間と引くべき瞬間を分け、曲の流れを支えます。",
+        "zh": "区分吉他该出现和该留白的瞬间，让歌曲更流畅。"
+      }
+    },
+    {
+      "visible": true,
+      "label": "04",
+      "title": {
+        "ko": "Live Support",
+        "en": "Live Support",
+        "ja": "ライブサポート",
+        "zh": "现场支援"
+      },
+      "description": {
+        "ko": "쇼케이스, 공연, 방송, 리허설에서 안정적인 톤과 파트 운용을 제공합니다.",
+        "en": "Stable tone and part handling for showcases, concerts, broadcasts, and rehearsals.",
+        "ja": "ショーケース、ライブ、放送、リハーサルで安定したトーンとパート運用を提供します。",
+        "zh": "为Showcase、演出、节目和排练提供稳定的音色与声部执行。"
+      }
+    }
+  ],
+  "gear": [
+    {
+      "visible": true,
+      "name": "Suhr Classic S",
+      "category": "Electric Guitar",
+      "image": "assets/gallery/gear-suhr-classic-s.jpg",
+      "tags": [
+        "Clean",
+        "Session",
+        "Pop"
+      ],
+      "description": {
+        "ko": "선명한 클린과 안정적인 세션 톤을 위한 메인 기타 후보.",
+        "en": "A main guitar candidate for clear clean parts and stable session tones.",
+        "ja": "透明感のあるクリーンと安定したセッショントーンのためのメイン候補。",
+        "zh": "适合清晰Clean和稳定录音音色的主力吉他候选。"
+      }
+    },
+    {
+      "visible": true,
+      "name": "Fender Jazzmaster",
+      "category": "Electric Guitar",
+      "image": "assets/gallery/gear-jazzmaster.jpg",
+      "tags": [
+        "Indie",
+        "Ambient",
+        "Texture"
+      ],
+      "description": {
+        "ko": "인디팝과 앰비언트 질감을 위한 넓은 울림의 기타.",
+        "en": "A wide-feeling guitar for indie pop and ambient textures.",
+        "ja": "インディーポップとアンビエントな質感に合う広がりのあるギター。",
+        "zh": "适合Indie Pop和Ambient质感的宽阔声音。"
+      }
+    },
+    {
+      "visible": true,
+      "name": "Kemper Player",
+      "category": "Amp / Profiler",
+      "image": "assets/gallery/gear-kemper-player.jpg",
+      "tags": [
+        "Recording",
+        "Live",
+        "Tone"
+      ],
+      "description": {
+        "ko": "녹음과 라이브에서 재현 가능한 톤을 빠르게 정리하기 위한 장비.",
+        "en": "For quickly shaping repeatable tones across recording and live settings.",
+        "ja": "録音とライブで再現しやすいトーンを素早く整理するための機材。",
+        "zh": "用于快速整理录音和现场都能复现的音色。"
+      }
+    },
+    {
+      "visible": true,
+      "name": "Ableton Live 12",
+      "category": "DAW",
+      "image": "assets/gallery/gear-ableton-live.webp",
+      "tags": [
+        "Recording",
+        "Remote Session"
+      ],
+      "description": {
+        "ko": "원격 세션, 데모 정리, 기타 스템 제작을 위한 작업 환경.",
+        "en": "A workspace for remote sessions, demo editing, and guitar stem delivery.",
+        "ja": "リモートセッション、デモ整理、ギターステム制作の作業環境。",
+        "zh": "用于远程录音、Demo整理和吉他Stem制作的工作环境。"
+      }
+    },
+    {
+      "visible": true,
+      "name": "Universal Audio Volt 476",
+      "category": "Recording Interface",
+      "image": "assets/gallery/gear-volt-476.jpg",
+      "tags": [
+        "Home Studio",
+        "Remote"
+      ],
+      "description": {
+        "ko": "홈 레코딩과 빠른 아이디어 녹음을 위한 오디오 인터페이스.",
+        "en": "An audio interface for home recording and quick idea capture.",
+        "ja": "ホームレコーディングと素早いアイデア録音のためのオーディオインターフェース。",
+        "zh": "用于家庭录音和快速记录想法的音频接口。"
+      }
+    },
+    {
+      "visible": true,
+      "name": "Kemper Head",
+      "category": "Amp / Profiler",
+      "image": "assets/gallery/gear-kemper-head.jpg",
+      "tags": [
+        "Recording",
+        "Live",
+        "Profiler"
+      ],
+      "description": {
+        "ko": "라이브와 레코딩 환경에서 Kemper Head를 메인 장비로 사용합니다.",
+        "en": "I use the Kemper Head as one of my main tools for live performances and recording work.",
+        "ja": "ライブやレコーディングの現場で、Kemper Headをメイン機材のひとつとして使用しています。",
+        "zh": "在现场演出和录音环境中，我将 Kemper Head 作为主要设备之一使用。"
+      }
+    }
+  ],
+  "sound": {
+    "description": {
+      "ko": "화려한 연주보다 곡 안에 자연스럽게 남는 톤과 질감을 지향합니다. \n\n클린, 크런치, 나일론 레이어, 앰비언트 계열 이펙트를 곡의 분위기와\n편곡의 결에 맞춰 설계합니다.",
+      "en": "Rather than focusing on flashy playing, I aim for guitar tones and textures that naturally remain within the song. \nI shape clean tones, crunch sounds, nylon guitar layers, and ambient effects to match the mood of the track and the flow of the arrangement.",
+      "ja": "華やかな演奏よりも、楽曲の中に自然に残るトーンと質感を大切にしています。クリーントーン、クランチサウンド、ナイロンギターのレイヤー、アンビエント系のエフェクトを、曲の雰囲気やアレンジの流れに合わせて設計します。",
+      "zh": "相比华丽的演奏，我更注重在歌曲中自然留下的音色与质感。我会根据作品的氛围和编曲走向，设计干净音色、轻微过载音色、尼龙吉他层次以及氛围类效果。"
+    },
+    "genreTags": [
+      {
+        "text": "City Pop",
+        "visible": true
+      },
+      {
+        "text": "Indie Pop",
+        "visible": true
+      },
+      {
+        "text": "R&B",
+        "visible": true
+      },
+      {
+        "text": "Ambient",
+        "visible": true
+      },
+      {
+        "text": "Pop Session",
+        "visible": true
+      }
+    ],
+    "toneWords": [
+      {
+        "text": "Clean",
+        "visible": true
+      },
+      {
+        "text": "Crunch & Drive",
+        "visible": true
+      },
+      {
+        "text": "Nylon Layer & Acoustic",
+        "visible": true
+      },
+      {
+        "text": "Warm Delay",
+        "visible": false
+      },
+      {
+        "text": "80's Soft Chorus",
+        "visible": true
+      }
+    ],
+    "setupTags": [
+      {
+        "text": "Jazzmaster",
+        "visible": true
+      },
+      {
+        "text": "Suhr Classic S",
+        "visible": true
+      },
+      {
+        "text": "Kemper Profiler Head / Player",
+        "visible": true
+      },
+      {
+        "text": "Ableton Live",
+        "visible": true
+      },
+      {
+        "text": "Stomp PedalBoard ETC.",
+        "visible": true
+      }
+    ]
+  },
+  "teams": [
+    {
+      "visible": true,
+      "name": "INRYUAE",
+      "role": {
+        "ko": "Guitar / Project Member",
+        "en": "Guitar / Project Member",
+        "ja": "Guitar / Project Member",
+        "zh": "Guitar / Project Member"
+      },
+      "description": {
+        "ko": "잊고살아가는 우리들의 모든 사랑을 노래하고싶은 밴드 인류애입니다.",
+        "en": "We are INRYUAE, a band that wants to sing about all the love we tend to forget as we live on.",
+        "ja": "忘れながら生きていく私たちのすべての愛を歌いたいバンド、インリュエです。",
+        "zh": "我们是 INRYUAE，一支想要歌唱那些在生活中渐渐被我们遗忘的所有爱的乐队。"
+      },
+      "image": "assets/gallery/team-inryuae.jpg",
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/in.ryu.ae/",
+          "visible": true
+        },
+        {
+          "label": "Website",
+          "url": "https://bandinryuae.vercel.app/",
+          "visible": true
+        }
+      ]
+    },
+    {
+      "visible": true,
+      "name": "People",
+      "role": {
+        "ko": "Guitar / Project Member",
+        "en": "Guitar / Project Member",
+        "ja": "Guitar / Project Member",
+        "zh": "Guitar / Project Member"
+      },
+      "description": {
+        "ko": "사람의 감정을 음악에 담아내는 그룹사운드 People입니다.",
+        "en": "We are People, a group sound band that captures human emotions through music.",
+        "ja": "人の感情を音楽に込めるグループサウンド、Peopleです。",
+        "zh": "我们是 People，一支将人的情感融入音乐中的乐队。"
+      },
+      "image": "assets/gallery/team-people.jpg",
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/band.pp/",
+          "visible": true
+        },
+        {
+          "label": "Website",
+          "url": "https://litt.ly/pp.band?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQPOTM2NjE5NzQzMzkyNDU5AAGnQe6Ih40_MmAHvVrgANSn7_OEQSfVo-WfPn_braSoMC554M1Q2C403ZGGavY_aem_i3wCneMuhSJQMScAFajHZg",
+          "visible": true
+        }
+      ]
+    }
+  ],
+  "instagram": {
+    "mode": "embed",
+    "username": "@hhyeon_0302",
+    "profileUrl": "https://www.instagram.com/hhyeon_0302/",
+    "embedCode": "<behold-widget feed-id=\"iRk87aJpteughlk9xiOU\"></behold-widget>\n<script>\n  (() => {\n    const d=document,s=d.createElement(\"script\");s.type=\"module\";\n    s.src=\"https://w.behold.so/widget.js\";d.head.append(s);\n  })();\n</script>",
+    "posts": [
+      {
+        "visible": false,
+        "image": "assets/images/hero-main.jpg",
+        "url": "https://www.instagram.com/hhyeon_0302/",
+        "caption": {
+          "ko": "최근 작업과 활동 기록은 Instagram에서 업데이트됩니다.",
+          "en": "Recent work and activity notes are updated on Instagram.",
+          "ja": "最近の制作と活動記録はInstagramで更新されます。",
+          "zh": "最近的工作和活动记录会在Instagram更新。"
+        }
+      },
+      {
+        "visible": false,
+        "image": "assets/images/intro-line-photo.jpg",
+        "url": "https://www.instagram.com/hhyeon_0302/",
+        "caption": {
+          "ko": "앨범 커버와 공연 사진은 이곳에 가볍게 모아둘 수 있습니다.",
+          "en": "Album covers and performance photos can be collected here lightly.",
+          "ja": "アルバムカバーやライブ写真をここに軽くまとめられます。",
+          "zh": "专辑封面和演出照片可以轻量整理在这里。"
+        }
+      },
+      {
+        "visible": false,
+        "image": "assets/images/hero-sub.jpg",
+        "url": "https://www.instagram.com/hhyeon_0302/",
+        "caption": {
+          "ko": "Admin Mode에서 썸네일과 문구를 바꿔보세요.",
+          "en": "Update thumbnails and captions in Admin Mode.",
+          "ja": "Admin Modeでサムネイルと文言を変更できます。",
+          "zh": "可以在Admin Mode中更新缩略图和文字。"
+        }
+      }
+    ]
+  },
+  "gallery": [
+    {
+      "visible": true,
+      "title": {
+        "ko": "Hyeon",
+        "en": "Hyeon",
+        "ja": "Hyeon",
+        "zh": "Hyeon"
+      },
+      "category": {
+        "ko": "Profile",
+        "en": "Profile",
+        "ja": "Profile",
+        "zh": "Profile"
+      },
+      "placeholder": "profile",
+      "image": "assets/images/hero-main.jpg",
+      "alt": {
+        "ko": "",
+        "en": "",
+        "ja": "",
+        "zh": ""
+      }
+    },
+    {
+      "visible": true,
+      "title": {
+        "ko": "Main Pedalboard",
+        "en": "Main Pedalboard",
+        "ja": "メインペダルボード",
+        "zh": "主力效果器板"
+      },
+      "category": {
+        "ko": "Main Pedalboard",
+        "en": "Main Pedalboard",
+        "ja": "Main Pedalboard",
+        "zh": "Main Pedalboard"
+      },
+      "placeholder": "gallery",
+      "image": "assets/gallery/main-pedalboard.jpg",
+      "alt": {
+        "ko": "",
+        "en": "",
+        "ja": "",
+        "zh": ""
+      }
+    },
+    {
+      "visible": true,
+      "title": {
+        "ko": "Other Stomp Pedals",
+        "en": "Other Stomp Pedals",
+        "ja": "Other Stomp Pedals",
+        "zh": "Other Stomp Pedals"
+      },
+      "category": {
+        "ko": "Other Stomp Pedals",
+        "en": "Other Stomp Pedals",
+        "ja": "Other Stomp Pedals",
+        "zh": "Other Stomp Pedals"
+      },
+      "placeholder": "gallery",
+      "image": "assets/gallery/other-stomp-pedals.jpg",
+      "alt": {
+        "ko": "",
+        "en": "",
+        "ja": "",
+        "zh": ""
+      }
+    },
+    {
+      "visible": true,
+      "title": {
+        "ko": "Suhr Classic S",
+        "en": "Suhr Classic S",
+        "ja": "Suhr Classic S",
+        "zh": "Suhr Classic S"
+      },
+      "category": {
+        "ko": "Main Gear",
+        "en": "Main Gear",
+        "ja": "Main Gear",
+        "zh": "Main Gear"
+      },
+      "placeholder": "gallery",
+      "image": "assets/gallery/suhr-classic-s-alt.jpg",
+      "alt": {
+        "ko": "",
+        "en": "",
+        "ja": "",
+        "zh": ""
+      }
+    },
+    {
+      "visible": true,
+      "title": {
+        "ko": "Fender Jazzmaster",
+        "en": "Fender Jazzmaster",
+        "ja": "Fender Jazzmaster",
+        "zh": "Fender Jazzmaster"
+      },
+      "category": {
+        "ko": "Sub Gear",
+        "en": "Sub Gear",
+        "ja": "Sub Gear",
+        "zh": "Sub Gear"
+      },
+      "placeholder": "gallery",
+      "image": "assets/gallery/fender-jazzmaster-alt.jpg",
+      "alt": {
+        "ko": "",
+        "en": "",
+        "ja": "",
+        "zh": ""
+      }
+    }
+  ],
+  "contactForm": {
+    "visible": true,
+    "recipientEmail": "kevin104@naver.com",
+    "formMode": "api",
+    "apiEndpoint": "/api/contact",
+    "externalActionUrl": "",
+    "subjectPrefix": "Session Inquiry from",
+    "title": {
+      "ko": "Contact",
+      "en": "Contact",
+      "ja": "Contact",
+      "zh": "Contact"
+    },
+    "helperText": {
+      "ko": "대용량 파일은 Google Drive, Dropbox, WeTransfer, SoundCloud, YouTube 등의 링크로 공유해주세요.",
+      "en": "Please share large files using Google Drive, Dropbox, WeTransfer, SoundCloud, YouTube, or another link.",
+      "ja": "大容量ファイルはGoogle Drive、Dropbox、WeTransfer、SoundCloud、YouTubeなどのリンクで共有してください。",
+      "zh": "大文件请通过 Google Drive、Dropbox、WeTransfer、SoundCloud、YouTube 或其他链接分享。"
+    },
+    "submitLabel": {
+      "ko": "이메일 문의 보내기",
+      "en": "Send Email Inquiry",
+      "ja": "メール問い合わせを送る",
+      "zh": "发送邮件咨询"
+    },
+    "fields": [
+      {
+        "id": "Name",
+        "type": "text",
+        "visible": true,
+        "required": true,
+        "label": {
+          "ko": "이름",
+          "en": "Name",
+          "ja": "名前",
+          "zh": "姓名"
+        },
+        "placeholder": {
+          "ko": "성함",
+          "en": "Name",
+          "ja": "名前",
+          "zh": "姓名"
+        }
+      },
+      {
+        "id": "Contact",
+        "type": "text",
+        "visible": true,
+        "required": true,
+        "label": {
+          "ko": "이메일 또는 Instagram",
+          "en": "Email or Instagram",
+          "ja": "メールまたはInstagram",
+          "zh": "邮箱或Instagram"
+        },
+        "placeholder": {
+          "ko": "reply@email.com / @username",
+          "en": "reply@email.com / @username",
+          "ja": "reply@email.com / @username",
+          "zh": "reply@email.com / @username"
+        }
+      },
+      {
+        "id": "ProjectType",
+        "type": "text",
+        "visible": true,
+        "required": true,
+        "label": {
+          "ko": "프로젝트 유형",
+          "en": "Project Type",
+          "ja": "プロジェクト種別",
+          "zh": "项目类型"
+        },
+        "placeholder": {
+          "ko": "녹음 / 라이브 / 편곡 / 톤 디자인",
+          "en": "Recording / live / arrangement / tone design",
+          "ja": "録音 / ライブ / アレンジ / トーンデザイン",
+          "zh": "录音 / 现场 / 编配 / 音色设计"
+        }
+      },
+      {
+        "id": "Deadline",
+        "type": "text",
+        "visible": true,
+        "required": true,
+        "label": {
+          "ko": "마감일",
+          "en": "Deadline",
+          "ja": "締切",
+          "zh": "截止日期"
+        },
+        "placeholder": {
+          "ko": "예: 2026.07.31",
+          "en": "Example: 2026.07.31",
+          "ja": "例: 2026.07.31",
+          "zh": "例如: 2026.07.31"
+        }
+      },
+      {
+        "id": "budget",
+        "type": "text",
+        "visible": false,
+        "required": false,
+        "label": {
+          "ko": "예산",
+          "en": "Budget",
+          "ja": "予算",
+          "zh": "预算"
+        },
+        "placeholder": {
+          "ko": "가능한 범위로 적어주세요",
+          "en": "Share a rough range if possible",
+          "ja": "可能な範囲で記入してください",
+          "zh": "可填写大致范围"
+        }
+      },
+      {
+        "id": "ReferenceLink",
+        "type": "url",
+        "visible": false,
+        "required": false,
+        "label": {
+          "ko": "레퍼런스 / 데모 링크",
+          "en": "Reference / Demo Link",
+          "ja": "参考 / デモリンク",
+          "zh": "参考 / Demo 链接"
+        },
+        "placeholder": {
+          "ko": "Drive, Dropbox, SoundCloud, YouTube 링크",
+          "en": "Drive, Dropbox, SoundCloud, YouTube link",
+          "ja": "Drive, Dropbox, SoundCloud, YouTubeリンク",
+          "zh": "Drive、Dropbox、SoundCloud、YouTube链接"
+        }
+      },
+      {
+        "id": "Message",
+        "type": "textarea",
+        "visible": true,
+        "required": true,
+        "label": {
+          "ko": "문의 내용",
+          "en": "Message",
+          "ja": "メッセージ",
+          "zh": "留言"
+        },
+        "placeholder": {
+          "ko": "곡 분위기, 필요한 기타 파트, 일정 등을 적어주세요.",
+          "en": "Share the song mood, guitar parts needed, schedule, and any notes.",
+          "ja": "曲の雰囲気、必要なギターパート、スケジュールなどを書いてください。",
+          "zh": "请写下歌曲氛围、需要的吉他部分、日程等。"
+        }
+      }
+    ]
+  },
+  "contactLinks": [
+    {
+      "visible": true,
+      "type": "Instagram",
+      "label": {
+        "ko": "Instagram",
+        "en": "Instagram",
+        "ja": "Instagram",
+        "zh": "Instagram"
+      },
+      "value": "@hhyeon_0302",
+      "href": "https://www.instagram.com/hhyeon_0302/"
+    },
+    {
+      "visible": true,
+      "type": "Email",
+      "label": {
+        "ko": "Email Inquiry",
+        "en": "Email Inquiry",
+        "ja": "Email Inquiry",
+        "zh": "Email Inquiry"
+      },
+      "value": "kevin104@naver.com",
+      "href": "#contact"
+    },
+    {
+      "visible": false,
+      "type": "youtube",
+      "label": {
+        "ko": "YouTube",
+        "en": "YouTube",
+        "ja": "YouTube",
+        "zh": "YouTube"
+      },
+      "value": "",
+      "href": ""
+    },
+    {
+      "visible": false,
+      "type": "soundcloud",
+      "label": {
+        "ko": "SoundCloud",
+        "en": "SoundCloud",
+        "ja": "SoundCloud",
+        "zh": "SoundCloud"
+      },
+      "value": "",
+      "href": ""
+    },
+    {
+      "visible": false,
+      "type": "bandcamp",
+      "label": {
+        "ko": "Bandcamp",
+        "en": "Bandcamp",
+        "ja": "Bandcamp",
+        "zh": "Bandcamp"
+      },
+      "value": "",
+      "href": ""
+    },
+    {
+      "visible": true,
+      "type": "Spotify",
+      "label": {
+        "ko": "Spotify",
+        "en": "Spotify",
+        "ja": "Spotify",
+        "zh": "Spotify"
+      },
+      "value": "Hyeon",
+      "href": "https://open.spotify.com/artist/1FvDhZ58qhFecAIjW00jI4?si=UtMbz8ESQ8q6Ny1ZRRH9gA"
+    },
+    {
+      "visible": false,
+      "type": "linktree",
+      "label": {
+        "ko": "Linktree",
+        "en": "Linktree",
+        "ja": "Linktree",
+        "zh": "Linktree"
+      },
+      "value": "",
+      "href": ""
+    },
+    {
+      "visible": false,
+      "type": "custom",
+      "label": {
+        "ko": "Custom Link",
+        "en": "Custom Link",
+        "ja": "Custom Link",
+        "zh": "Custom Link"
+      },
+      "value": "",
+      "href": ""
+    }
+  ],
+  "footer": {
+    "slogan": {
+      "ko": "Make waves, dive deeper.",
+      "en": "Make waves, dive deeper.",
+      "ja": "Make waves, dive deeper.",
+      "zh": "Make waves, dive deeper."
+    },
+    "copyright": {
+      "ko": "© 2026 HYEON. All rights reserved.",
+      "en": "© 2026 HYEON. All rights reserved.",
+      "ja": "© 2026 HYEON. All rights reserved.",
+      "zh": "© 2026 HYEON. All rights reserved."
+    }
+  }
+}
