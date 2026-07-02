@@ -1,6 +1,6 @@
 # HYEON Portfolio
 
-HYEON의 개인 기타리스트 프로필, 세션 문의 페이지, 링크-in-bio 허브로 쓰기 위한 정적 웹사이트입니다. 백엔드 없이 GitHub + Vercel에 배포할 수 있고, 일반 내용은 Admin Mode에서 수정한 뒤 `data.json`으로 내보내는 방식입니다.
+HYEON의 개인 기타리스트 프로필, 세션 문의 페이지, 링크-in-bio 허브로 쓰기 위한 정적 웹사이트입니다. 최신 작업물은 Instagram을 메인 라이브 포트폴리오로 연결하고, 이 사이트는 프로필/문의 허브 역할을 합니다. 백엔드 없이 GitHub + Vercel에 배포할 수 있고, 일반 내용은 Admin Mode에서 수정한 뒤 `data.json`으로 내보내는 방식입니다.
 
 ## 1. 로컬에서 실행하기
 
@@ -178,7 +178,7 @@ assets/logo/hyeon-logo.png
 https://www.instagram.com/hhyeon_0302/
 ```
 
-embed 코드는 로컬 미리보기보다 Vercel 배포 후 더 잘 작동하는 경우가 있습니다. embed 코드가 비어 있어도 `View Instagram` 버튼은 항상 보입니다.
+embed 코드는 로컬 미리보기보다 Vercel 배포 후 더 잘 작동하는 경우가 있습니다. embed 코드가 비어 있어도 `Instagram에서 포트폴리오 보기` 버튼은 항상 보입니다.
 
 manual 모드는 fallback입니다. 외부 위젯을 쓰지 않을 때만 postcard 카드를 직접 관리하세요.
 
@@ -262,6 +262,23 @@ Admin에서 수정한 내용은 자동으로 GitHub에 저장되지 않습니다
 5. Build Command는 비워둡니다.
 6. Output Directory도 비워둡니다.
 7. Deploy를 누릅니다.
+
+GitHub/Vercel에 올릴 주요 파일:
+
+- `index.html`
+- `style.css`
+- `app.js`
+- `data.json`
+- `README.md`
+- `assets/`
+- `api/contact.js`는 현재 FormSubmit 모드에서는 사용하지 않지만, 나중에 Resend 방식으로 바꿀 수 있도록 남겨도 됩니다.
+
+올리지 않아도 되는 파일:
+
+- `.env.local`
+- `.DS_Store`
+- `__MACOSX/`
+- `._*`
 
 ## 16. 평소에 수정할 파일
 

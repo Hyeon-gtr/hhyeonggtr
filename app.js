@@ -36,6 +36,7 @@ const state = {
 const app = document.getElementById("app");
 let adminRoot = null;
 let jsonApplyTimer = null;
+let revealObserver = null;
 
 init();
 
@@ -83,6 +84,87 @@ function renderPublic() {
   document.body.classList.toggle("menu-is-open", state.menuOpen);
   app.className = "app-shell";
   app.replaceChildren(renderHeader(), renderMain(), renderFooter());
+  setupRevealAnimations();
+}
+
+function setupRevealAnimations() {
+  if (revealObserver) {
+    revealObserver.disconnect();
+    revealObserver = null;
+  }
+
+  const targets = collectRevealTargets();
+  if (!targets.length) return;
+
+  targets.forEach((target) => {
+    target.classList.add("reveal");
+    if (target.matches(".image-frame")) {
+      target.classList.add("reveal-image");
+    }
+  });
+
+  const prefersReducedMotion = window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches;
+  if (prefersReducedMotion || !("IntersectionObserver" in window)) {
+    targets.forEach((target) => target.classList.add("reveal-visible"));
+    return;
+  }
+
+  revealObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add("reveal-visible");
+      observer.unobserve(entry.target);
+    });
+  }, {
+    rootMargin: "0px 0px -8% 0px",
+    threshold: 0.12
+  });
+
+  targets.forEach((target) => revealObserver.observe(target));
+}
+
+function collectRevealTargets() {
+  const selectors = [
+    ".hero__copy > *",
+    ".hero__media > .image-frame",
+    ".hero__press-stack > .image-frame",
+    ".banner-card",
+    ".section-heading",
+    ".about-layout__photo",
+    ".editorial-copy",
+    ".feature-card",
+    ".gear-card",
+    ".sound-lead",
+    ".index-block",
+    ".team-card",
+    ".account-row",
+    ".embed-frame",
+    ".postcard",
+    ".contact-sheet-card",
+    ".contact-card",
+    ".inquiry-form"
+  ];
+  const targets = [];
+  const seen = new Set();
+
+  app.querySelectorAll(selectors.join(",")).forEach((target) => {
+    if (seen.has(target)) return;
+    seen.add(target);
+    setRevealDelay(target);
+    targets.push(target);
+  });
+
+  return targets;
+}
+
+function setRevealDelay(target) {
+  const parent = target.parentElement;
+  const siblingIndex = parent ? Array.from(parent.children).indexOf(target) : 0;
+  const isHero = Boolean(target.closest(".hero"));
+  const staggered = target.matches(".banner-card, .feature-card, .gear-card, .index-block, .team-card, .postcard, .contact-sheet-card, .contact-card");
+  const delay = isHero ? Math.min(siblingIndex * 70, 350) : staggered ? Math.min(siblingIndex * 55, 260) : 0;
+
+  target.style.setProperty("--reveal-delay", `${delay}ms`);
 }
 
 function renderHeader() {
@@ -339,7 +421,7 @@ function renderInstagram() {
   const section = createSection("instagram");
   const config = state.data.instagram || {};
   const account = createEl("div", "account-row");
-  const profileButton = createEl("a", "button button--primary", t("ui.viewInstagram"));
+  const profileButton = createEl("a", "button button--primary", localText(config.portfolioCtaLabel) || t("ui.viewInstagram"));
 
   setHref(profileButton, config.profileUrl || "#");
   account.append(createEl("span", "account-row__handle", config.username || "@hhyeon_0302"), profileButton);
@@ -417,7 +499,7 @@ function renderInquiryForm() {
   const form = createEl("form", "inquiry-form");
   const heading = createEl("div", "inquiry-form__heading");
   const fields = createEl("div", "inquiry-form__fields");
-  const helper = createEl("p", "inquiry-form__helper", localText(config.helperText));
+  const helper = renderInquiryHelper(config);
   const noteText = localText(config.formSubmitNote);
   const note = noteText ? createEl("p", "inquiry-form__note", noteText) : null;
   const submit = createEl("button", "button button--primary", localText(config.submitLabel) || "Send");
@@ -449,6 +531,27 @@ function renderInquiryForm() {
   form.addEventListener("submit", handleInquirySubmit);
   form.append(heading, fields, submit, createInquiryStatus());
   return form;
+}
+
+function renderInquiryHelper(config) {
+  const wrap = createEl("div", "inquiry-form__helper");
+  const helperText = localText(config.helperText);
+  const instagram = state.data.instagram || {};
+  const profileUrl = instagram.profileUrl || "";
+
+  helperText
+    .split(/\n+/)
+    .map((line) => line.trim())
+    .filter(Boolean)
+    .forEach((line) => wrap.append(createEl("p", "", line)));
+
+  if (profileUrl && isSafeUrl(profileUrl)) {
+    const link = createEl("a", "text-link inquiry-form__portfolio-link", localText(instagram.portfolioCtaLabel) || t("ui.viewInstagram"));
+    setHref(link, profileUrl);
+    wrap.append(link);
+  }
+
+  return wrap;
 }
 
 async function handleInquirySubmit(event) {
@@ -651,35 +754,38 @@ async function submitFormSubmitInquiry(endpoint, payload) {
   const target = endpoint || "https://formsubmit.co/ajax/kevin104@naver.com";
   const response = await fetch(target, {
     method: "POST",
-    headers: { Accept: "application/json" },
-    body: buildFormSubmitData(payload)
+    headers: {
+      Accept: "application/json",
+      "Content-Type": "application/json"
+    },
+    body: JSON.stringify(buildFormSubmitData(payload))
   });
   return readInquiryResponse(response);
 }
 
 function buildFormSubmitData(payload) {
-  const formData = new FormData();
+  const data = {};
   const name = payload.name || "Unknown";
   const contact = payload.contact || "";
   const replyTo = extractInquiryEmail(contact);
   const message = buildFormSubmitMessage(payload);
 
-  formData.append("name", name);
-  formData.append("email", replyTo);
-  formData.append("contact", contact);
-  formData.append("_replyto", replyTo);
-  formData.append("_subject", payload.subject || `Session Inquiry from ${name}`);
-  formData.append("_captcha", "false");
-  formData.append("message", message);
-  formData.append("pageUrl", payload.pageUrl || "");
-  formData.append("language", payload.language || "");
+  data.name = name;
+  data.email = replyTo;
+  data.contact = contact;
+  data._replyto = replyTo;
+  data._subject = payload.subject || `Session Inquiry from ${name}`;
+  data._captcha = "false";
+  data.message = message;
+  data.pageUrl = payload.pageUrl || "";
+  data.language = payload.language || "";
 
   (payload.fields || []).forEach((field) => {
     if (!field.label) return;
-    formData.append(field.label, field.value || "-");
+    data[field.label] = field.value || "-";
   });
 
-  return formData;
+  return data;
 }
 
 function buildFormSubmitMessage(payload) {

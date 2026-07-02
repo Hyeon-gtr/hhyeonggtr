@@ -842,6 +842,12 @@
     "mode": "embed",
     "username": "@hhyeon_0302",
     "profileUrl": "https://www.instagram.com/hhyeon_0302/",
+    "portfolioCtaLabel": {
+      "ko": "Instagram에서 포트폴리오 보기",
+      "en": "View Portfolio on Instagram",
+      "ja": "Instagramでポートフォリオを見る",
+      "zh": "在 Instagram 查看作品集"
+    },
     "embedCode": "<behold-widget feed-id=\"iRk87aJpteughlk9xiOU\"></behold-widget>\n<script>\n  (() => {\n    const d=document,s=d.createElement(\"script\");s.type=\"module\";\n    s.src=\"https://w.behold.so/widget.js\";d.head.append(s);\n  })();\n</script>",
     "posts": [
       {
@@ -1011,10 +1017,10 @@
       "zh": "Contact"
     },
     "helperText": {
-      "ko": "간단한 프로젝트 내용과 일정, 필요한 기타 파트를 적어주세요.",
-      "en": "Please share the project details, schedule, and the guitar parts you need.",
-      "ja": "プロジェクト内容、スケジュール、必要なギターパートを簡単にご記入ください。",
-      "zh": "请简单填写项目内容、日程以及需要的吉他部分。"
+      "ko": "세션 기타 녹음, 라이브 서포트, 편곡 및 기타 톤메이킹 관련 문의를 받고 있습니다.\n곡의 분위기, 필요한 기타 파트, 마감일을 함께 적어주시면 더 정확하게 답변드릴 수 있습니다.\n최신 작업물과 연주 기록은 Instagram에서 확인하실 수 있습니다.",
+      "en": "Available for session guitar recording, live support, arrangement, and guitar tone design.\nPlease include the project mood, required guitar parts, and deadline so I can respond more accurately.\nRecent works and performance updates are available on Instagram.",
+      "ja": "セッションギター録音、ライブサポート、アレンジ、ギタートーンメイクに関するご相談を受け付けています。\n曲の雰囲気、必要なギターパート、締切を一緒に書いていただくと、より正確に返信できます。\n最新の制作物と演奏記録はInstagramで確認できます。",
+      "zh": "接受 Session 吉他录音、现场支援、编曲和吉他音色设计相关咨询。\n请一起填写歌曲氛围、需要的吉他部分和截止日期，这样我可以更准确地回复。\n最新作品和演奏记录可在 Instagram 查看。"
     },
     "formSubmitNote": {
       "ko": "첫 전송 시 kevin104@naver.com 메일함에서 FormSubmit 확인 메일을 승인해야 할 수 있습니다.",
