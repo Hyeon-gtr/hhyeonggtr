@@ -4,6 +4,7 @@ const ADMIN_PASSWORD_KEY = "hyeon:admin-password";
 const THEME_KEY = "hyeon:selected-theme";
 const DEFAULT_ADMIN_PASSWORD = "akxoddl104";
 const THEME_OPTIONS = ["light", "dark", "system"];
+const BACK_TO_TOP_SCROLL_OFFSET = 500;
 const ADMIN_TABS = [
   { id: "site", label: "Site / Header" },
   { id: "hero", label: "Hero" },
@@ -77,14 +78,19 @@ function bindGlobalShortcuts() {
       applyTheme();
     }
   });
+
+  window.addEventListener("scroll", updateBackToTopVisibility, { passive: true });
+  window.addEventListener("resize", updateBackToTopVisibility);
 }
 
 function renderPublic() {
   applyDocumentMeta();
   document.body.classList.toggle("menu-is-open", state.menuOpen);
+  document.body.classList.toggle("admin-is-open", state.adminOpen);
   app.className = "app-shell";
-  app.replaceChildren(renderHeader(), renderMain(), renderFooter());
+  app.replaceChildren(renderHeader(), renderMain(), renderFooter(), renderBackToTopButton());
   setupRevealAnimations();
+  updateBackToTopVisibility();
 }
 
 function setupRevealAnimations() {
@@ -855,6 +861,53 @@ function renderFooter() {
   return footer;
 }
 
+function renderBackToTopButton() {
+  const button = createEl("button", "back-to-top", "TOP");
+  button.id = "backToTop";
+  button.type = "button";
+  button.setAttribute("aria-label", "Back to top");
+  button.addEventListener("click", scrollBackToTop);
+  return button;
+}
+
+function updateBackToTopVisibility() {
+  const button = document.getElementById("backToTop");
+  if (!button) return;
+
+  const shouldShow = !state.adminOpen && window.scrollY > BACK_TO_TOP_SCROLL_OFFSET && !doesBackToTopOverlapContent(button);
+  button.classList.toggle("is-visible", shouldShow);
+}
+
+function scrollBackToTop() {
+  const prefersReducedMotion = window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches;
+  window.scrollTo({ top: 0, behavior: prefersReducedMotion ? "auto" : "smooth" });
+}
+
+function doesBackToTopOverlapContent(button) {
+  const buttonRect = button.getBoundingClientRect();
+  const blockingSelectors = [
+    ".contact-card",
+    ".inquiry-form input",
+    ".inquiry-form textarea",
+    ".inquiry-form button[type='submit']",
+    ".footer-admin",
+    ".admin-entry",
+    ".menu-toggle",
+    ".language-switch",
+    ".theme-toggle"
+  ];
+
+  return Array.from(document.querySelectorAll(blockingSelectors.join(","))).some((element) => {
+    const rect = element.getBoundingClientRect();
+    const visible = rect.width > 0 && rect.height > 0 && rect.bottom > 0 && rect.top < window.innerHeight;
+    return visible && rectsIntersect(buttonRect, rect);
+  });
+}
+
+function rectsIntersect(a, b) {
+  return a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top;
+}
+
 function createSection(key) {
   const section = createEl("section", "section-band");
   const heading = createEl("div", "section-heading");
@@ -944,12 +997,16 @@ function createEmbedFrame(embedCode) {
 function openAdmin() {
   state.adminOpen = true;
   state.adminMessage = "";
+  document.body.classList.add("admin-is-open");
+  updateBackToTopVisibility();
   renderAdmin();
 }
 
 function closeAdmin() {
   state.adminOpen = false;
   state.adminMessage = "";
+  document.body.classList.remove("admin-is-open");
+  updateBackToTopVisibility();
   removeAdminRoot();
 }
 
