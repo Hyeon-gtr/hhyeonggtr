@@ -40,7 +40,7 @@ Command + Shift + A
 기본 비밀번호:
 
 ```text
-0302
+akxoddl104
 ```
 
 이 비밀번호는 강한 보안 기능이 아닙니다. 정적 사이트에서 로컬 편집 화면을 열기 위한 간단한 도구입니다.
@@ -82,7 +82,7 @@ Admin은 탭으로 나뉘어 있습니다.
 
 예시:
 
-- `ISSUE 0302`
+- `ISSUE`
 - `PROFILE NOTES`
 - `GEAR INDEX`
 - `SOUND INDEX`
@@ -192,21 +192,21 @@ Contact 섹션에는 사이트 안에서 작성하는 문의 폼이 있습니다
 kevin104@naver.com
 ```
 
-기본 모드는 `api`입니다. 방문자가 폼을 제출하면 사이트 안에서 `/api/contact`로 전송되고, Vercel 서버리스 함수가 이메일 발송 서비스로 메일을 보냅니다. 방문자의 메일 앱을 열지 않습니다.
+현재 기본 모드는 `formsubmit`입니다. 방문자가 폼을 제출하면 사이트 안에서 FormSubmit AJAX 엔드포인트로 전송됩니다. 방문자의 메일 앱을 열지 않습니다.
 
 - Name
 - Email or Instagram
 - Project Type
 - Deadline
-- Budget
-- Reference / Demo Link
 - Message
 
 파일 업로드는 넣지 않았습니다. 정적 사이트라 서버에 파일을 받을 수 없기 때문입니다.
 
-대용량 파일은 Google Drive, Dropbox, WeTransfer, SoundCloud, YouTube 같은 링크로 공유하도록 안내합니다.
+첫 FormSubmit 전송 시 `kevin104@naver.com` 메일함에서 FormSubmit 확인 메일을 승인해야 할 수 있습니다.
 
-Vercel 환경 변수에 아래 값을 설정해야 실제 메일이 발송됩니다.
+현재 `formsubmit` 모드에서는 Resend API key나 Vercel 환경 변수가 필요하지 않습니다.
+
+`api/contact.js`는 나중에 Resend 방식으로 다시 전환할 가능성을 위해 남겨둔 파일입니다. 나중에 Resend로 되돌리려면 `contactForm.formMode`를 `api`로 바꾸고 Vercel 환경 변수에 아래 값을 설정한 뒤 다시 배포하세요.
 
 ```text
 RESEND_API_KEY=Resend에서 발급한 API key
@@ -214,9 +214,7 @@ CONTACT_FROM_EMAIL=HYEON Portfolio <인증된_발신주소>
 CONTACT_TO_EMAIL=kevin104@naver.com
 ```
 
-`CONTACT_FROM_EMAIL`은 Resend에서 인증된 도메인의 발신 주소를 사용하세요. 환경 변수를 추가한 뒤 Vercel에서 다시 배포해야 적용됩니다.
-
-`python3 -m http.server 8010`은 정적 화면 확인용입니다. 이 방식은 `/api/contact` 서버리스 함수를 실행하지 않으므로 실제 메일 발송 테스트는 Vercel 배포 후 진행하세요.
+`python3 -m http.server 8010`으로도 화면과 FormSubmit 제출 흐름을 확인할 수 있습니다. 실제 메일 수신 여부는 배포 후 FormSubmit 확인 메일 승인 상태에 따라 달라질 수 있습니다.
 
 ## 12. 외부 폼 모드
 
@@ -225,7 +223,7 @@ CONTACT_TO_EMAIL=kevin104@naver.com
 - `Form mode`: `external`
 - `External form action URL`: 외부 폼 action URL
 
-URL이 없거나 유효하지 않으면 기본 `/api/contact` 방식이 사용됩니다.
+URL이 없거나 유효하지 않으면 현재 기본 FormSubmit 방식이 사용됩니다.
 
 ## 13. 테마 설정
 

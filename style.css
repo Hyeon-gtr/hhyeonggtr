@@ -793,6 +793,11 @@ figure {
   font-size: 14px;
 }
 
+.inquiry-form__note {
+  color: var(--muted);
+  font-size: 12px;
+}
+
 .inquiry-form__fields {
   display: grid;
   gap: 12px;

@@ -999,8 +999,9 @@
   "contactForm": {
     "visible": true,
     "recipientEmail": "kevin104@naver.com",
-    "formMode": "api",
+    "formMode": "formsubmit",
     "apiEndpoint": "/api/contact",
+    "formSubmitEndpoint": "https://formsubmit.co/ajax/kevin104@naver.com",
     "externalActionUrl": "",
     "subjectPrefix": "Session Inquiry from",
     "title": {
@@ -1010,10 +1011,16 @@
       "zh": "Contact"
     },
     "helperText": {
-      "ko": "대용량 파일은 Google Drive, Dropbox, WeTransfer, SoundCloud, YouTube 등의 링크로 공유해주세요.",
-      "en": "Please share large files using Google Drive, Dropbox, WeTransfer, SoundCloud, YouTube, or another link.",
-      "ja": "大容量ファイルはGoogle Drive、Dropbox、WeTransfer、SoundCloud、YouTubeなどのリンクで共有してください。",
-      "zh": "大文件请通过 Google Drive、Dropbox、WeTransfer、SoundCloud、YouTube 或其他链接分享。"
+      "ko": "간단한 프로젝트 내용과 일정, 필요한 기타 파트를 적어주세요.",
+      "en": "Please share the project details, schedule, and the guitar parts you need.",
+      "ja": "プロジェクト内容、スケジュール、必要なギターパートを簡単にご記入ください。",
+      "zh": "请简单填写项目内容、日程以及需要的吉他部分。"
+    },
+    "formSubmitNote": {
+      "ko": "첫 전송 시 kevin104@naver.com 메일함에서 FormSubmit 확인 메일을 승인해야 할 수 있습니다.",
+      "en": "For the first submission, the recipient inbox may need to confirm a FormSubmit verification email.",
+      "ja": "初回送信時に、kevin104@naver.com の受信箱で FormSubmit の確認メールを承認する必要がある場合があります。",
+      "zh": "首次提交时，可能需要在 kevin104@naver.com 邮箱中确认 FormSubmit 验证邮件。"
     },
     "submitLabel": {
       "ko": "이메일 문의 보내기",
@@ -1110,24 +1117,6 @@
           "en": "Share a rough range if possible",
           "ja": "可能な範囲で記入してください",
           "zh": "可填写大致范围"
-        }
-      },
-      {
-        "id": "ReferenceLink",
-        "type": "url",
-        "visible": false,
-        "required": false,
-        "label": {
-          "ko": "레퍼런스 / 데모 링크",
-          "en": "Reference / Demo Link",
-          "ja": "参考 / デモリンク",
-          "zh": "参考 / Demo 链接"
-        },
-        "placeholder": {
-          "ko": "Drive, Dropbox, SoundCloud, YouTube 링크",
-          "en": "Drive, Dropbox, SoundCloud, YouTube link",
-          "ja": "Drive, Dropbox, SoundCloud, YouTubeリンク",
-          "zh": "Drive、Dropbox、SoundCloud、YouTube链接"
         }
       },
       {

@@ -185,7 +185,7 @@ function renderHero() {
   section.id = "home";
 
   const copy = createEl("div", "hero__copy");
-  const issue = createEl("p", "eyebrow", `${state.data.site?.issueLabel || "ISSUE 0302"} / ${state.data.site?.locationLabel || "SEOUL-TOKYO"}`);
+  const issue = createEl("p", "eyebrow", `${state.data.site?.issueLabel || "ISSUE"} / ${state.data.site?.locationLabel || "SEOUL-TOKYO"}`);
   const title = createEl("h1", "hero__title", state.data.site?.name || "HYEON");
   const role = createEl("p", "hero__role", t("hero.roleTitle"));
   const intro = createEl("p", "hero__intro", t("hero.intro"));
@@ -418,12 +418,15 @@ function renderInquiryForm() {
   const heading = createEl("div", "inquiry-form__heading");
   const fields = createEl("div", "inquiry-form__fields");
   const helper = createEl("p", "inquiry-form__helper", localText(config.helperText));
+  const noteText = localText(config.formSubmitNote);
+  const note = noteText ? createEl("p", "inquiry-form__note", noteText) : null;
   const submit = createEl("button", "button button--primary", localText(config.submitLabel) || "Send");
 
   heading.append(
     createEl("h3", "inquiry-form__title", localText(config.title) || "Site Inquiry Form"),
     helper
   );
+  if (note) heading.append(note);
 
   visibleItems(config.fields).forEach((field) => {
     const fieldWrap = createEl("label", `inquiry-field inquiry-field--${field.type === "textarea" ? "wide" : "short"}`);
@@ -473,7 +476,9 @@ async function handleInquirySubmit(event) {
   const payload = buildInquiryPayload(values, config, { recipient, subject });
 
   try {
-    if (config.formMode === "external" && isSafeExternalFormUrl(config.externalActionUrl)) {
+    if (config.formMode === "formsubmit") {
+      await submitFormSubmitInquiry(config.formSubmitEndpoint, payload);
+    } else if (config.formMode === "external" && isSafeExternalFormUrl(config.externalActionUrl)) {
       await submitExternalInquiry(config.externalActionUrl, payload);
     } else {
       await submitApiInquiry(config.apiEndpoint || "/api/contact", payload);
@@ -619,10 +624,10 @@ function inquirySuccessMessage() {
 
 function inquiryErrorMessage(error) {
   const messages = {
-    ko: "문의 전송에 실패했습니다. 잠시 후 다시 시도해주세요.",
-    en: "The inquiry could not be sent. Please try again in a moment.",
-    ja: "問い合わせを送信できませんでした。少し時間を置いてもう一度お試しください。",
-    zh: "咨询发送失败。请稍后再试。"
+    ko: "문의 전송에 실패했습니다. 인스타그램 또는 이메일로 문의해주세요.",
+    en: "The inquiry could not be sent. Please contact me through Instagram or email.",
+    ja: "問い合わせを送信できませんでした。Instagramまたはメールでご連絡ください。",
+    zh: "咨询发送失败。请通过 Instagram 或邮箱联系我。"
   };
   return error?.userMessage || messages[state.lang] || messages.ko;
 }
@@ -640,6 +645,57 @@ async function submitApiInquiry(endpoint, payload) {
     body: JSON.stringify(payload)
   });
   return readInquiryResponse(response);
+}
+
+async function submitFormSubmitInquiry(endpoint, payload) {
+  const target = endpoint || "https://formsubmit.co/ajax/kevin104@naver.com";
+  const response = await fetch(target, {
+    method: "POST",
+    headers: { Accept: "application/json" },
+    body: buildFormSubmitData(payload)
+  });
+  return readInquiryResponse(response);
+}
+
+function buildFormSubmitData(payload) {
+  const formData = new FormData();
+  const name = payload.name || "Unknown";
+  const contact = payload.contact || "";
+  const replyTo = extractInquiryEmail(contact);
+  const message = buildFormSubmitMessage(payload);
+
+  formData.append("name", name);
+  formData.append("email", replyTo);
+  formData.append("contact", contact);
+  formData.append("_replyto", replyTo);
+  formData.append("_subject", payload.subject || `Session Inquiry from ${name}`);
+  formData.append("_captcha", "false");
+  formData.append("message", message);
+  formData.append("pageUrl", payload.pageUrl || "");
+  formData.append("language", payload.language || "");
+
+  (payload.fields || []).forEach((field) => {
+    if (!field.label) return;
+    formData.append(field.label, field.value || "-");
+  });
+
+  return formData;
+}
+
+function buildFormSubmitMessage(payload) {
+  const lines = [];
+  (payload.fields || []).forEach((field) => {
+    if (!field.label) return;
+    lines.push(`${field.label}: ${field.value || "-"}`);
+  });
+  lines.push(`pageUrl: ${payload.pageUrl || "-"}`);
+  lines.push(`language: ${payload.language || "-"}`);
+  return lines.join("\n");
+}
+
+function extractInquiryEmail(value) {
+  const match = String(value || "").match(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i);
+  return match ? match[0] : "";
 }
 
 async function submitExternalInquiry(actionUrl, payload) {
@@ -808,7 +864,7 @@ function renderAdminLogin() {
   const card = createEl("form", "admin-login");
   const close = createEl("button", "admin-close", "×");
   const title = createEl("h2", "", "Admin Mode");
-  const description = createEl("p", "", "로컬 편집 도구입니다. 초기 비밀번호는 0302입니다.");
+  const description = createEl("p", "", "로컬 편집 도구입니다. 관리자 비밀번호를 입력해 주세요.");
   const input = createEl("input", "admin-input");
   const submit = createEl("button", "button button--primary", "열기");
   const message = createEl("p", "admin-message", state.adminMessage);
@@ -906,7 +962,7 @@ function renderAdminActions() {
   const resetButton = createEl("button", "button button--secondary", "Reset");
   const passwordInput = createEl("input", "admin-input");
   const savePassword = createEl("button", "button button--secondary", "Save Password");
-  const clearPassword = createEl("button", "button button--text", "Use 0302");
+  const clearPassword = createEl("button", "button button--text", "Use default password");
   const message = createEl("p", "admin-message", state.adminMessage);
 
   importInput.type = "file";
@@ -943,7 +999,7 @@ function renderAdminActions() {
   clearPassword.type = "button";
   clearPassword.addEventListener("click", () => {
     removeStorage(ADMIN_PASSWORD_KEY);
-    setAdminMessage("기본 비밀번호 0302로 되돌렸습니다.");
+    setAdminMessage("기본 비밀번호로 되돌렸습니다.");
   });
 
   wrap.append(importLabel, copyButton, downloadButton, resetButton, passwordInput, savePassword, clearPassword, message);
@@ -1045,8 +1101,9 @@ function renderAdminContactTab() {
   grid.append(
     adminCheckbox("Show inquiry form", form.visible !== false, (checked) => setPath(["contactForm", "visible"], checked)),
     adminInput("Recipient email", form.recipientEmail, (value) => setPath(["contactForm", "recipientEmail"], value)),
-    adminSelect("Form mode", form.formMode || "api", ["api", "external"], (value) => setPath(["contactForm", "formMode"], value)),
+    adminSelect("Form mode", form.formMode || "formsubmit", ["formsubmit", "api", "external"], (value) => setPath(["contactForm", "formMode"], value)),
     adminInput("API endpoint", form.apiEndpoint || "/api/contact", (value) => setPath(["contactForm", "apiEndpoint"], value)),
+    adminInput("FormSubmit endpoint", form.formSubmitEndpoint || "https://formsubmit.co/ajax/kevin104@naver.com", (value) => setPath(["contactForm", "formSubmitEndpoint"], value)),
     adminInput("External form action URL", form.externalActionUrl, (value) => setPath(["contactForm", "externalActionUrl"], value)),
     adminInput("Subject prefix", form.subjectPrefix, (value) => setPath(["contactForm", "subjectPrefix"], value))
   );
